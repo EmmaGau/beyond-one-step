@@ -14,6 +14,9 @@ authors:
   - name: Armand Kassaï Koupaï
     affiliations:
       name: Sorbonne Université, CNRS, ISIR
+  - name: Jean-Noël Vittaut
+    affiliations:
+      name: Université Paris 8 Vincennes-Saint-Denis
   - name: Patrick Gallinari
     affiliations:
       name: Sorbonne Université, CNRS, ISIR & Criteo AI Lab
