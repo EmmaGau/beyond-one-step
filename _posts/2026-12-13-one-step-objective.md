@@ -58,7 +58,7 @@ _styles: |
   html[data-theme="dark"] #osf-toc-pop a.cur { background:#2f3a4a; color:#9cc3ff; }
   .osf-tldr { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.7fr); gap:1.4rem; align-items:center; }
   @media (max-width:1000px){ .osf-tldr { grid-template-columns:1fr; } }
-  @media (min-width:1400px){ .osf-tldr { margin-right:-340px !important; } }
+  @media (min-width:1500px){ .osf-tldr { margin-right:-340px !important; } }
   .osf-tldr { background:#f3f4f6; border:1px solid #e3e6ea; border-radius:14px; padding:1rem 1.3rem 1.1rem; margin:0 0 2rem; }
   html[data-theme="dark"] .osf-tldr { background:#23272e; border-color:#3a4049; }
   d-article p.osf-tldr-title { margin:0 0 .5rem !important; font-size:.8rem; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:#4b5563; }
@@ -76,23 +76,23 @@ _styles: |
                     border-radius:14px; background:rgba(248,250,252,.95); box-shadow:0 2px 10px rgba(0,0,0,.07); z-index:5; }
   html[data-theme="dark"] figure.osf-side > .osf-side-in { background:#fff; }
   figure.osf-side.osf-side-left > .osf-side-in { left:auto; right:calc(100% + 36px); }
-  figure.osf-side figcaption { font-size:.78rem; line-height:1.4; margin:.4rem .3rem 0; color:rgba(0,0,0,.6); }
+  figure.osf-side figcaption { font-size:.88rem !important; line-height:1.45; margin:.5rem .4rem 0; color:rgba(0,0,0,.78) !important; }
   /* not enough margin: back in the text column */
-  @media (max-width:1399px) {
+  @media (max-width:1499px) {
     figure.osf-side { height:auto; margin:1rem 0; }
     figure.osf-side > .osf-side-in { position:static; width:auto; max-width:460px; margin:0 auto; }
   }
   /* box pinned in the left margin, top-aligned where it is placed (Assumptions & scope) */
   .osf-lnote { position:relative; height:0; margin:0; overflow:visible; }
   .osf-lnote > .osf-assume-side { position:absolute; top:0; right:calc(100% + 36px); width:280px; margin:0; font-size:.86rem; line-height:1.5; z-index:4; }
-  @media (max-width:1399px) {
+  @media (max-width:1499px) {
     .osf-lnote { height:auto; }
     .osf-lnote > .osf-assume-side { position:static; width:auto; margin:1.2rem 0; font-size:inherit; }
   }
   /* Limitations pinned in the left margin, at the end of each sheet */
   .osf-mnote { position:relative; height:0; margin:0; overflow:visible; }
   .osf-mnote > .osf-box-side { position:absolute; bottom:0; right:calc(100% + 36px); width:280px; margin:0; font-size:.86rem; line-height:1.5; z-index:4; }
-  @media (max-width:1399px) {
+  @media (max-width:1499px) {
     .osf-mnote { height:auto; }
     .osf-mnote > .osf-box-side { position:static; width:auto; margin:1.2rem 0; font-size:inherit; }
   }
@@ -329,6 +329,13 @@ _styles: |
                       border-radius:8px; background:rgba(234,88,12,.05); font-size:.9rem; }
   details.osf-notes > summary { cursor:pointer; font-weight:700; color:#c2410c; }
   html[data-theme="dark"] details.osf-notes > summary { color:#fb923c; }
+
+  /* ===== slightly wider text column (~800px instead of ~700px); margin figures unchanged ===== */
+  @media (min-width:1180px) {
+    d-title, d-byline, d-article, d-appendix, d-abstract {
+      grid-template-columns:[screen-start] 1fr [page-start kicker-start] 60px [middle-start] 60px [text-start kicker-end] 72px 72px 72px 72px 72px 72px 72px 72px [text-end gutter-start] 60px [middle-end] 60px [page-end gutter-end] 1fr [screen-end] !important;
+    }
+  }
 ---
 
 <div class="osf-tldr" markdown="1">
